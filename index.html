@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awwwards-Style Web Design Agency</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Premium web design agency delivering high-end digital experiences.">
+    
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-counter">0%</div>
+    </div>
+
+    <!-- Main Content Wrapper (for Lenis) -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Navigation -->
+            <nav class="navbar">
+                <div class="container nav-container">
+                    <a href="#home" class="nav-logo">MUHAMMED MUNAVIR</a>
+                    <div class="nav-links">
+                        <a href="#about" class="nav-link">About</a>
+                        <a href="#services" class="nav-link">Services</a>
+                        <a href="#work" class="nav-link">Work</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                    <button class="hamburger" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu">
+                <div class="mobile-menu-inner">
+                    <div class="mobile-nav-links">
+                        <a href="#home" class="mobile-link">Home</a>
+                        <a href="#about" class="mobile-link">About</a>
+                        <a href="#services" class="mobile-link">Services</a>
+                        <a href="#work" class="mobile-link">Work</a>
+                        <a href="#contact" class="mobile-link">Contact</a>
+                    </div>
+                    <div class="mobile-socials">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+                        <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <canvas id="hero-canvas"></canvas>
+                <div class="hero-content container">
+                    <h1 class="hero-title" data-split>ENGINEERING INTELLIGENT SOLUTIONS</h1>
+                    <div class="hero-bottom">
+                        <p class="hero-subtitle">AI Developer specializing in Machine Learning, Generative AI, and scalable intelligent applications that solve real-world problems.</p>
+                        <a href="#work" class="btn magnetic-btn"><span>View Work</span></a>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="scroll-line"></div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about section-padding" id="about">
+                <div class="container">
+                    <h2 class="section-label">About Us</h2>
+                    <p class="about-statement" data-split-scroll>I'm an AI Developer passionate about building intelligent, data-driven solutions that create real-world impact. With a foundation in Python and Django and a growing expertise in Artificial Intelligence and Data Science, I transform complex data into smart, scalable applications. I continuously explore emerging AI technologies to build innovative digital experiences that combine performance, creativity, and purposeful design.</p>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="services section-padding" id="services">
+                <div class="container">
+                    <h2 class="section-label">Our Expertise</h2>
+                    <div class="services-list">
+                        <div class="service-row">
+                            <h3 class="service-name">Artificial Intelligence</h3>
+                            <p class="service-desc">Intelligent solutions for real-world challenges.</p>
+                            <span class="service-icon">↗</span>
+                        </div>
+                        <div class="service-row">
+                            <h3 class="service-name">Machine Learning</h3>
+                            <p class="service-desc">Predictive models powered by data.</p>
+                            <span class="service-icon">↗</span>
+                        </div>
+                        <div class="service-row">
+                            <h3 class="service-name">Data Science</h3>
+                            <p class="service-desc">Insights that drive smarter decisions.</p>
+                            <span class="service-icon">↗</span>
+                        </div>
+                        <div class="service-row">
+                            <h3 class="service-name">Python Development</h3>
+                            <p class="service-desc">Scalable and efficient applications.</p>
+                            <span class="service-icon">↗</span>
+                        </div>
+                            <div class="service-row">
+                            <h3 class="service-name">Backend Development</h3>
+                            <p class="service-desc">Reliable systems built with Django.</p>
+                            <span class="service-icon">↗</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hover Image Reveal Container -->
+                <div class="service-image-preview">
+                    <img src="" alt="Service Preview">
+                </div>
+            </section>
+
+            <!-- Selected Work Section -->
+            <section class="work section-padding" id="work">
+                <div class="container">
+                    <h2 class="section-label">Selected Work</h2>
+                    <!-- <div class="work-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="design">Design</button>
+                        <button class="filter-btn" data-filter="development">Development</button>
+                    </div> -->
+                    
+                    <div class="work-grid">
+                        <div class="work-card" data-category="design">
+                            <a href="https://github.com/pmunavir33/skincare" target="_blank" rel="noopener noreferrer">
+                                <div class="work-img-wrapper" data-cursor-text="View Project">
+                                    <img src="src/Project 1.jpg" alt="Project 1" class="work-img">
+                                </div>
+                            </a>
+                            <div class="work-info">
+                                <h3 class="work-title">Skin Care Website</h3><br>
+                                <p class="work-category">A responsive skincare platform built with Python and Django, offering secure authentication, product management, and a smooth online shopping experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Process Section -->
+            <section class="process section-padding" id="process">
+                <div class="container">
+                    <h2 class="section-label">How We Work</h2>
+                </div>
+                <div class="process-horizontal-container">
+                    <div class="process-wrapper">
+                        <div class="process-step">
+                            <div class="step-number">01</div>
+                            <h3 class="step-title">Discovery</h3>
+                            <p class="step-desc"><b>Understanding Your Goals</b></p>
+                            <p class="step-desc">I start by learning about your business, challenges, and objectives to identify the best AI solution.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">02</div>
+                            <h3 class="step-title">Research & Planning</h3>
+                            <p class="step-desc"><b>Designing the Right Strategy</b></p>
+                            <p class="step-desc">I analyze requirements, select the right AI models and technologies, and create a clear development roadmap.</p>
+                        </div>
+                        <div class="process-step"> 
+                            <div class="step-number">03</div>
+                            <h3 class="step-title">Development</h3>
+                            <p class="step-desc"><b>Building Intelligent Solutions</b></p>
+                            <p class="step-desc">I develop AI-powered applications, automation systems, APIs, and modern web experiences using clean and scalable code.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">04</div>
+                            <h3 class="step-title">Testing & Optimization</h3>
+                            <p class="step-desc"><b>Ensuring Quality</b></p>
+                            <p class="step-desc">Every feature is tested, optimized, and refined to deliver reliable performance, accuracy, and a seamless user experience.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">05</div>
+                            <h3 class="step-title">Deployment</h3>
+                            <p class="step-desc"><b>Launching the Product</b></p>
+                            <p class="step-desc">I deploy the application securely, configure the production environment, and ensure everything runs smoothly.</p>
+                        </div>
+                            <div class="process-step">
+                            <div class="step-number">06</div>
+                            <h3 class="step-title">Continuos Support</h3>
+                            <p class="step-desc"><b>Growing Beyond Launch</b></p>
+                            <p class="step-desc">I provide ongoing improvements, performance optimization, feature updates, and technical support as your project evolves.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta section-padding" id="contact">
+                <div class="container cta-container">
+                    <h2 class="cta-title">Let's build something extraordinary.</h2>
+                    <form class="contact-form">
+                        <div class="input-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" name="message" required placeholder=" " rows="4"></textarea>
+                            <label for="message">Project Details</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div id="form-feedback" class="form-feedback"></div>
+                        <button type="submit" class="btn magnetic-btn">
+                            <span class="btn-text">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-marquee">
+                    <div class="marquee-content">
+                        <span>AI Developer</span> • <span>Machine Learning</span> • <span>Generative AI</span> • <span>Data Science</span> •
+                        <span>AI Developer</span> • <span>Machine Learning</span> • <span>Generative AI</span> • <span>Data Science</span> •
+                    </div>
+                </div>
+                <div class="container footer-content">
+                    <div class="footer-top">
+                        <h2 class="footer-logo">MUHAMMED MUNAVIR©</h2>
+                        <div class="footer-links">
+                            <a href="https://www.instagram.com/munavirlabs?igsh=MWU2YzlsNmJza2hzNQ==&utm_source=ig_contact_invite" target="_blank" rel="noopener noreferrer" class="magnetic-btn link-hover"><span>Instagram</span></a>
+                            <a href="https://www.linkedin.com/in/muhammed-munavir-p" target="_blank" rel="noopener noreferrer" class="magnetic-btn link-hover"><span>LinkedIn</span></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    
+    <!-- Lenis (Smooth Scroll) -->
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
+    
+    <!-- SplitType -->
+    <script src="https://unpkg.com/split-type"></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
